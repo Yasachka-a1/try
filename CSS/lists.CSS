@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+body {
+    background-color:rgb(163, 240, 198)
+}
+p {
+    font-size: 60px;
+    color: blue;
+    background-color: yellow;
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    text-align: center;
+}
+ul, ol {
+    font-size:24px;
+    color: rgb(173, 95, 236);
+}
+.l1 li {
+    padding-left: 16px; 
+}
+ol {
+    margin-left: 26px; 
+}
+
+@counter-style cs-symbolic {
+  system: symbolic;
+  symbols: '*' ⁑ † ‡;
+  range: 1 16;
+  suffix: " ";
+}
+
+ul.l2 {
+  list-style: cs-symbolic;
+  margin-left: 26px;
+}
+ul.l3 {
+  list-style: armenian;
+  margin-left: 20px;
+}
+
+@counter-style lower-ukrainian {
+  system: alphabetic;
+  symbols: 'а' 'б' 'в' 'г' 'ґ' 'д' 'е' 'є' 'ж' 'з' 'и' 'і' 'ї' 'й' 'к' 'л' 'м' 'н' 'о' 'п' 'р' 'с' 'т' 'у' 'ф' 'х' 'ц' 'ч' 'ш' 'щ' 'ь' 'ю' 'я';
+  suffix: ") ";
+  prefix: "(";
+}
+
+ol.l4 {
+  list-style-type: lower-ukrainian;
+}
+
+.lx li::marker {
+  color: rgb(199, 15, 15);
+  font-size: 1.2em;
+}

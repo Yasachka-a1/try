@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Домашнє завдання градієнти</title>
+<style>
+
+body {
+	background-color: #303135;
+	color: white;
+	font-family: Arial;
+	margin: 20px;
+}
+
+h1 {
+	font-size: 24px;
+}
+
+h2 {
+	margin-top: 40px;
+	font-size: 18px;
+}
+
+.box {
+	width: 200px;
+	height: 130px;
+	display: inline-block;
+	margin: 5px;
+	border: 1px solid gray;
+}
+
+p {
+	color: #cccccc;
+	font-size: 14px;
+	margin-top: 2px;
+}
+
+</style>
+</head>
+<body>
+
+<h1>градієнти домашнє завдання</h1>
+
+<h2>1. Лінійні градієнти</h2>
+
+<div class="box" style="background: linear-gradient(90deg, #ff5f6d, #ffc371);"></div>
+<p>зліва направо</p>
+
+<div class="box" style="background: linear-gradient(180deg, #43cea2, #185a9d);"></div>
+<p>зверху вниз</p>
+
+<div class="box" style="background: linear-gradient(to bottom right, #ee0979, #ff6a00);"></div>
+<p>по діагоналі</p>
+
+<div class="box" style="background: linear-gradient(45deg, #8e2de2, #4a00e0);"></div>
+<p>кут 45 градусів</p>
+
+<div class="box" style="background: linear-gradient(120deg, #f7971e, #ffd200, #21d4fd);"></div>
+<p>3 кольори, кут 120</p>
+
+
+<h2>2. Радіальні градієнти</h2>
+
+<div class="box" style="background: radial-gradient(circle, #ffe259, #ffa751, #d13c3c);"></div>
+<p>круглий</p>
+
+<div class="box" style="background: radial-gradient(ellipse, #43e97b, #38f9d7, #185a9d);"></div>
+<p>еліптичний</p>
+
+<div class="box" style="background: radial-gradient(circle at center, #f857a6, #ff5858);"></div>
+<p>центр посередині</p>
+
+<div class="box" style="background: radial-gradient(circle at 20% 30%, #fceabb, #f8b500, #6a3093);"></div>
+<p>зміщений центр</p>
+
+
+<h2>3. Конічні градієнти</h2>
+
+<div class="box" style="background: conic-gradient(#ff0000, #ffff00, #00ff00, #0000ff, #ff0000);"></div>
+<p>простий конічний</p>
+
+<div class="box" style="background: conic-gradient(#ff9a9e, #fecfef, #a18cd1, #fbc2eb, #ff9a9e);"></div>
+<p>3+ кольори</p>
+
+<div class="box" style="background: conic-gradient(from 90deg, #08aeea, #2af598, #08aeea);"></div>
+<p>зміщений початковий кут</p>
+
+<div class="box" style="background: conic-gradient(at 30% 70%, #f6d365, #fda085, #f6d365);"></div>
+<p>зміщений центр</p>
+
+
+<h2>4. Повторювальні градієнти</h2>
+
+<div class="box" style="background: repeating-linear-gradient(45deg, #1e3c72 0px, #1e3c72 10px, #2a5298 10px, #2a5298 20px);"></div>
+<p>repeating-linear-gradient</p>
+
+<div class="box" style="background: repeating-linear-gradient(90deg, #ff512f 0px, #ff512f 8px, #f09819 8px, #f09819 16px);"></div>
+<p>repeating-linear-gradient смуги</p>
+
+<div class="box" style="background: repeating-radial-gradient(circle, #56ccf2 0px, #56ccf2 10px, #2f80ed 10px, #2f80ed 20px);"></div>
+<p>repeating-radial-gradient</p>
+
+<div class="box" style="background: repeating-conic-gradient(#ffb347 0deg 20deg, #2c3e50 20deg 40deg);"></div>
+<p>repeating-conic-gradient</p>
+
+
+<h2>5. Накладення декількох градієнтів</h2>
+
+<div class="box" style="background: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.7), transparent 30%), linear-gradient(135deg, #2980b9, #8e44ad);"></div>
+<p>блиск на синьо-фіолетовому</p>
+
+<div class="box" style="background: radial-gradient(circle at 80% 20%, rgba(255,255,0,0.6), transparent 40%), radial-gradient(circle at 20% 80%, rgba(255,0,150,0.5), transparent 40%), linear-gradient(180deg, #0f2027, #203a43, #2c5364);"></div>
+<p>дві плями світла на темному тлі</p>
+
+<div class="box" style="background: conic-gradient(from 45deg at 70% 30%, rgba(255,255,255,0.4), transparent 50%), linear-gradient(45deg, #ee9ca7, #ffdde1);"></div>
+<p>конічний блиск на розовому</p>
+
+</body>
+</html>
